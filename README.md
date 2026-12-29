@@ -243,6 +243,18 @@ Aspiring Software Developer | Java Programmer
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:164E63,100:00F7FF&height=150&section=footer&text=Thanks%20For%20Visiting!&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%"/>
 
+## 👤 Author
+
+**Your Name:** Shivani Gajul
+
+📧 Email: gajulshivani88@gmail.com
+
+🔗 GitHub: https://github.com/gajulshivani
+
+
+
+
+
 ### ⭐ Keep Learning | Keep Coding | Keep Growing ⭐
 
 *Built with Java and a passion for programming.*
