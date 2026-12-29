@@ -1,5 +1,3 @@
-
-
 public class ChatbotLogic {
 
     public String getResponse(String question) {
